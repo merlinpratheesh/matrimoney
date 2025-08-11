@@ -1,0 +1,8 @@
+[build]
+  functions = "netlify/functions"
+  publish = "dist" # Change this to your Angular build output folder (usually dist/project-name)
+
+[[redirects]]
+  from = "/.netlify/functions/googleSheet"
+  to = "/.netlify/functions/googleSheet"
+  status = 200

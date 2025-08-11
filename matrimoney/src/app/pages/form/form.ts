@@ -47,6 +47,7 @@ export class Form {
     this.submitting = true;
     this.gs.submitForm(this.form.value).subscribe({
       next: (res: { status: string }) => {
+        console.log(res)
         this.submitting = false;
         if (res?.status === 'success') {
           this.message = 'Saved successfully';
