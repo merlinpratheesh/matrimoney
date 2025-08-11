@@ -1,0 +1,71 @@
+<div class="form-card">
+  <h3 class="title">வைகுண்டர் திருமண தகவு நிலையம்</h3>
+
+  <form [formGroup]="form" (ngSubmit)="submit()">
+    <div class="grid">
+      <label>பெயர் *</label>
+      <input formControlName="name" />
+
+      <label>தந்தை / கணவர் பெயர்</label>
+      <input formControlName="husband_father_name" />
+
+      <label>தாய் பெயர்</label>
+      <input formControlName="mother_name" />
+
+      <label>பிறப்பு தேதி</label>
+      <input type="date" formControlName="birth_date" />
+
+      <label>நேரம்</label>
+      <input formControlName="time" placeholder="hh:mm" />
+
+      <label>பிறப்பு இடம்</label>
+      <input formControlName="place_of_birth" />
+
+      <label>தெரு / ஊர்</label>
+      <input formControlName="native_place" />
+
+      <label>முகவரி</label>
+      <textarea formControlName="address"></textarea>
+
+      <label>பாலினம்</label>
+      <select formControlName="gender">
+        <option value="">எதிர்</option>
+        <option value="male">ஆண்</option>
+        <option value="female">பெண்</option>
+        <option value="other">மற்றவை</option>
+      </select>
+
+      <label>வேலை / தொழில்</label>
+      <input formControlName="occupation" />
+
+      <label>குறிப்பு</label>
+      <textarea formControlName="notes"></textarea>
+    </div>
+
+    <div class="two-grids">
+      <div class="grid-box">
+        <div class="grid-title">கிரக நிலை</div>
+        <div class="vis-grid">
+          <!-- visually replicate boxes; not interactive per-cell but you can extend -->
+          <div class="cell" *ngFor="let c of gridCells; let i = index"></div>
+          <textarea formControlName="grakaNilai" placeholder="கிரக நிலை (optional)"></textarea>
+        </div>
+      </div>
+
+      <div class="grid-box">
+        <div class="grid-title">அம்சம்</div>
+        <div class="vis-grid">
+          <div class="cell" *ngFor="let c of gridCells; let i = index"></div>
+          <textarea formControlName="amsam" placeholder="அம்சங்கள் (optional)"></textarea>
+        </div>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button type="submit" [disabled]="submitting">{{submitting ? 'Saving...' : 'Save'}}</button>
+      <button type="button"  (click)="goToList()">View Submissions</button>
+    </div>
+
+    <div class="msg" *ngIf="message">{{message}}</div>
+  </form>
+</div>

@@ -1,0 +1,15 @@
+.form-card{max-width:920px;margin:0 auto;padding:18px;border:1px solid #eee;background:#fff}
+.title{color:#b00000;font-weight:700;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{font-weight:600}
+input,textarea,select{width:100%;padding:8px;border:1px solid #ccc;border-radius:4px}
+textarea{min-height:64px}
+.two-grids{display:flex;gap:16px;margin-top:16px}
+.grid-box{flex:1;border:1px solid #ddd;padding:10px;border-radius:6px}
+.grid-title{font-weight:700;text-align:center;margin-bottom:8px;color:#b00000}
+.vis-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.cell{height:40px;border:1px solid #b00000;background:#fff}
+.vis-grid textarea{grid-column:1 / -1;margin-top:8px}
+.actions{margin-top:14px;display:flex;gap:8px}
+button{padding:8px 12px;border-radius:6px;background:#56b8e6;color:white;border:none}
+.msg{margin-top:12px;color:green}
