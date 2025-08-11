@@ -1,6 +1,6 @@
 [build]
   functions = "netlify/functions"
-  publish = "dist" # Change this to your Angular build output folder (usually dist/project-name)
+  publish = "dist\matrimoney"
 
 [[redirects]]
   from = "/.netlify/functions/googleSheet"
